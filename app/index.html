@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NusaData · Statistik Indonesia</title>
+<meta name="description" content="Indonesia in numbers: population, economy, health and education — every figure with its source and year. Works offline, on desktop and phone.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script>
+// Apply the saved theme before first paint so the page never flashes.
+try { if (localStorage.getItem('nusadata-theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch (e) { /* no storage: stay light */ }
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="#/overview"><span class="brand-mark" aria-hidden="true">N</span><span class="brand-name">NusaData</span><span class="brand-sub">Statistik Indonesia</span></a>
+    <nav id="main-nav" aria-label="Sections">
+      <a href="#/overview">Overview</a>
+      <a href="#/population">Population</a>
+      <a href="#/economy">Economy</a>
+      <a href="#/health">Health</a>
+      <a href="#/education">Education</a>
+      <a href="#/sources">Sources</a>
+    </nav>
+    <button type="button" id="theme-toggle" aria-pressed="false">◐ Dark</button>
+  </div>
+</header>
+<main id="page" class="wrap"></main>
+<footer class="site-foot">
+  <div class="wrap">
+    <p><strong>NusaData — Statistik Indonesia.</strong> Figures as published to 26 November 2026, latest complete year 2024. Every figure names its publisher and year; see <a href="#/sources">Sources &amp; method</a>.</p>
+    <p class="foot-small">An independent presentation of public statistics. Not affiliated with BPS, the World Bank or any publisher cited. No network requests, no tracking, no cookies — the whole site runs from its own files.</p>
+  </div>
+</footer>
+<noscript><p class="noscript">NusaData needs JavaScript to draw its charts and tables. All figures are also listed on the Sources page in the site files.</p></noscript>
+<script type="module" src="main.js"></script>
+</body>
+</html>
